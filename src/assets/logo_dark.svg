@@ -1,0 +1,14 @@
+<svg width="200" height="40" viewBox="0 0 200 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo icon - Two interlocking angular shapes (blue top, purple bottom) -->
+  <path d="M6 6L18 2L14 18L6 6Z" fill="#147AFF" stroke="none"/>
+  <path d="M10 20L18 2L22 28L10 20Z" fill="#5044E5" stroke="none"/>
+  
+  <!-- Text: Chrono (white for dark mode) -->
+  <text x="30" y="26" font-family="Manrope, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5">
+    Chrono
+  </text>
+  <!-- Text: Livraison (purple) -->
+  <text x="88" y="26" font-family="Manrope, sans-serif" font-size="16" font-weight="700" fill="#5044E5" letter-spacing="-0.5">
+    Livraison
+  </text>
+</svg>
